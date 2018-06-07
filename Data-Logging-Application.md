@@ -2,6 +2,8 @@ The main objective of this application, called Data Logging Application, is to s
  
 Along with this application, “Data Viewer”, which is an independent application, is delivered (I hope I can finish it soon). Data Viewer allows you to view and plot logged data while or after recording.
 
+[![icon.png](https://s22.postimg.cc/mk94xx17l/icon.png)](https://postimg.cc/image/vf9z8fpzx/)
+
 ## Main Features
 * Stand-alone application that can be executed on an independent PC - no need to be on a computational PC
 * Storing data in a binary-size file (of TDMS format) that is readable in other applications such as Excel, MATLAB, Python and LabVIEW
@@ -22,3 +24,19 @@ The data logging applications supports 36 data types including scalars, 1-dimens
 
 To give you a brief overview, it can store scalars as well as 1 or 2 dimensional arrays of the following data types: boolean, int/uint(8,16,32,64 bits), single-precision(32 bits) or double precision(64 bits) floating point and string. 
 
+## A Quick How-To Start
+To start with logging, follow the instruction below:
+
+0.	Set the locations for the TDMS log file and the database file. If the database for a selected library is not available, the application can make a base database for data logging
+1.	Select the file name.
+2.	Initialize the application. Deployed Libraries are then shown.
+3.	Select one deployed library.
+4.	Check the database status. If the database is available, skip step 5.
+5.	Create database. This is disabled if the database is available.
+6.	Select a deployed library and variables that you want to log.
+7.	Set the sample rate and the server name. 
+8.	(Optional) Add more information to the log file.
+9.	Start recording.
+10.	Stop recording when you want. The logged file is found in the location you specified in step 0. 
+
+[![image.png](https://s22.postimg.cc/qzw5h5nmp/image.png)](https://postimg.cc/image/uw9hd58m5/)
