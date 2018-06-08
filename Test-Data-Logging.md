@@ -17,3 +17,5 @@ This image is the result when the sampling rate is 100msec.
 I repeated the test but changed the sampling rate to 1sec. 
 
 [![P12.png](https://s33.postimg.cc/p6g35xrkf/P12.png)](https://postimg.cc/image/q8q9ohadn/)
+
+Everything looks as expected.
