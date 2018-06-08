@@ -4,7 +4,11 @@ Along with this application, “Data Viewer”, which is an independent applicat
 
 [![icon.png](https://s22.postimg.cc/mk94xx17l/icon.png)](https://postimg.cc/image/vf9z8fpzx/)
 
-### User Interface
+## Testing the app
+Have a look [here](https://github.com/EhsanPeymani/DataLoggingApp/wiki/Test-Data-Logging) to see how you can test the application. 
+
+
+## User Interface
 Here is a picture of the user interface.
 
 [![image.png](https://s33.postimg.cc/i9fw5uej3/image.png)](https://postimg.cc/image/xi5tjm87f/)
