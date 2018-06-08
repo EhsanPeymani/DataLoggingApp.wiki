@@ -108,3 +108,13 @@ If the user switch of **Auto Defrag** mode and the **buffer Size** is less than 
 The application is made robust with respect to exceptions and errors. 
 
 The custom error list can be found under /support/error lists.
+
+## Appending data to existing TDMS file
+If you start recording on an existing file, new data are appended to the file. In the file properties, there are 2 properties related to this. 
+
+1.	Appendix_no which shows the number of re-use of the file
+2.	DateTime_App_{i} which shows the timestamp for one specific append
+
+See the below image. It shows that the log file has been appended 2 times after the first use which was on 6/8/2018 15:36:49.382. The timestamps for appends are also given.
+
+[![image.png](https://s22.postimg.cc/jz4xwrba9/image.png)](https://postimg.cc/image/77qrq91i5/)
