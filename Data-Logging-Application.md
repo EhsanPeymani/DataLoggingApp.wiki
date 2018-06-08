@@ -70,7 +70,9 @@ The database templates are found using the menu bar: Help -> Database Template
 The application warns you if a database cannot be found for the selected deployed library (process). 
 To facilitate making a database, you can simply press _Create Database_. This will create a database for **all** variables in the designated folder as specified in the folder settings.
 
-**Note**: In case of a change in the deployed library, you can recreate the database using menu: __Tools -> Database -> Replace the existing database__.   
+**Note**: In case of a change in the deployed library, you can recreate the database using menu: _Tools -> Database -> Replace the existing database_. 
+
+**Datebase format** can be xlsx or csv. It can be specified using menu: _Settings -> Advanced Settings -> Database Type_. Also, you can specify the delimiter for the csv format using _Settings -> Advanced Settings -> CSV Delimiter_.    
 
 ### Only one process to log:
 One of the limitations of the application is that you can selected variables from one deployed library. A solution to log from several processes that can be deployed on different servers is to create one new library and bind variables to those that you want. 
