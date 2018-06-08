@@ -44,3 +44,35 @@ To start with logging, follow the instruction below:
 10.	Stop recording when you want. The logged file is found in the location you specified in step 0. 
 
 [![image.png](https://s22.postimg.cc/qzw5h5nmp/image.png)](https://postimg.cc/image/uw9hd58m5/)
+
+
+***
+
+
+# Some Cool Facts
+Here, I would like to pinpoint some cool features of this application. 
+To get to know the entire features, you need to have a look at the user guide either in /support/documentation or after installation using menu: Help -> User Giude
+
+## System Tray
+In development, there are occasions that you need to have many windows open. Some applications like a data logging application, can run in background and you do not need to see them. Actually, I personally like to free up space in the windows task bar if I am logging data for long time, and make the screen look neater.
+
+Minimizing the application will place the icon in system tray. Double clicking the system tray icon you will get the UI back at the screen. 
+
+You can disable the system tray feature using menu: View -> System Tray    
+
+[![image.png](https://s22.postimg.cc/s1g5bdse9/image.png)](https://postimg.cc/image/i454ibksd/)
+
+## Processes and Database
+The data logging relies on a database which contains information for the selected variables. This is to have faster logging. The database holds the name and data type for each selected variable.
+
+The database templates are found using the menu bar: Help -> Database Template
+
+The application warns you if a database cannot be found for the selected deployed library (process). 
+To facilitate making a database, you can simply press _Create Database_. This will create a database for **all** variables in the designated folder as specified in the folder settings.
+
+**Note**: In case of a change in the deployed library, you can recreate the database using menu: __Tools -> Database -> Replace the existing database__.   
+
+### Only one process to log:
+One of the limitations of the application is that you can selected variables from one deployed library. A solution to log from several processes that can be deployed on different servers is to create one new library and bind variables to those that you want. 
+
+This is possible to do using the database. See the templates for the database using the menu bar: Help -> Database Template
