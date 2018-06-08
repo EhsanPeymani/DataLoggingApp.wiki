@@ -65,6 +65,8 @@ You can disable the system tray feature using menu: View -> System Tray
 ## Processes and Database
 The data logging relies on a database which contains information for the selected variables. This is to have faster logging. The database holds the name and data type for each selected variable.
 
+Database is not more than a text file saved as csv or an excel sheet. 
+
 The database templates are found using the menu bar: Help -> Database Template
 
 The application warns you if a database cannot be found for the selected deployed library (process). 
@@ -72,7 +74,9 @@ To facilitate making a database, you can simply press _Create Database_. This wi
 
 **Note**: In case of a change in the deployed library, you can recreate the database using menu: _Tools -> Database -> Replace the existing database_. 
 
-**Datebase format** can be xlsx or csv. It can be specified using menu: _Settings -> Advanced Settings -> Database Type_. Also, you can specify the delimiter for the csv format using _Settings -> Advanced Settings -> CSV Delimiter_.    
+**Datebase format** can be xlsx or csv. It can be specified using menu: _Settings -> Advanced Settings -> Database Type_. Also, you can specify the delimiter for the csv format using _Settings -> Advanced Settings -> CSV Delimiter_.  
+
+**Note**: The database idea will be important when you realize that you can create the library using SV Creation Wizard when you have the database ready. Then, maintaining shared variable list and logging is done using a single database.     
 
 ### Only one process to log:
 One of the limitations of the application is that you can selected variables from one deployed library. A solution to log from several processes that can be deployed on different servers is to create one new library and bind variables to those that you want. 
