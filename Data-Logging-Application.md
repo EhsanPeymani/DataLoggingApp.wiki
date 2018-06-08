@@ -7,8 +7,7 @@ Along with this application, “Data Viewer”, which is an independent applicat
 ### User Interface
 Here is a picture of the user interface.
 
-[![image.png](https://s33.postimg.cc/5i1pz64pb/image.png)](https://postimg.cc/image/h75pn4vnv/)
-
+[![image.png](https://s33.postimg.cc/i9fw5uej3/image.png)](https://postimg.cc/image/xi5tjm87f/)
 ## Main Features
 * Stand-alone application that can be executed on an independent PC - no need to be on a computational PC
 * Storing data in a binary-size file (of TDMS format) that is readable in other applications such as Excel, MATLAB, Python and LabVIEW
