@@ -82,3 +82,29 @@ To facilitate making a database, you can simply press _Create Database_. This wi
 One of the limitations of the application is that you can selected variables from one deployed library. A solution to log from several processes that can be deployed on different servers is to create one new library and bind variables to those that you want. 
 
 This is possible to do using the database. See the templates for the database using the menu bar: Help -> Database Template
+
+## TDMS Fagmentation
+A file is fragmented when data are not stored in sequentially/continuously. 
+File fragmentation may result in large file size and may degrade performance (e.g. may slow down reading process).
+
+In the data logging application, there are two approaches to avoid/cure fragmented files. 
+
+1. File Defragment. This option defrags a TDMS file by removing fragmentation, and making the log file contiguous.
+There is an **Auto Defrag** option in the Preference in Setting Pane (alternatively: Ctrl+2 or menu bar: Settings -> Preference). If it is ON, the TDMS file is defragged after stopping recording.
+
+It is also possible to defrag a selected TDMS file using menu: go to Tools -> Defrag 
+
+[![image.png](https://s22.postimg.cc/4rb675zup/image.png)](https://postimg.cc/image/gt6k1b931/)
+
+2. Adjustable Buffer Size. With small buffer size, it is more likely to have fragmented files. Therefore, increasing the buffer size will increase the size of data chunks that are written in memory blocks. In turn, file fragmentation is smaller. The buffer size can be adjusted in Preference in Setting Pane (alternatively: Ctrl+2 or menu bar: Settings -> Preference).
+
+**Note**: With large buffer size, the Data Viewer (currently, another independent application) in online mode is updated when the new buffer of data is written in TDMS file.
+
+If the user switch of **Auto Defrag** mode and the **buffer Size** is less than 50, the following warning is shown to user before recording.
+
+[![image.png](https://s22.postimg.cc/ujaa1gdht/image.png)](https://postimg.cc/image/vybuq6ekt/)
+
+## Error Handling
+The application is made robust with respect to exceptions and errors. 
+
+The custom error list can be found under /support/error lists.
