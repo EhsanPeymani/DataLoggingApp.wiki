@@ -69,6 +69,10 @@ Database is not more than a text file saved as csv or an excel sheet.
 
 The database templates are found using the menu bar: Help -> Database Template
 
+The application looks for database with the same name as the deployed library with extensions “.xlsx”, “.xls”, and “.csv”, in order. If more than one database is found, the first found database is used but the following message is shown to the user.
+
+[![image.png](https://s22.postimg.cc/vs2r10xgh/image.png)](https://postimg.cc/image/qgnugbbdp/)
+
 The application warns you if a database cannot be found for the selected deployed library (process). 
 To facilitate making a database, you can simply press _Create Database_. This will create a database for **all** variables in the designated folder as specified in the folder settings.
 
@@ -118,3 +122,9 @@ If you start recording on an existing file, new data are appended to the file. I
 See the below image. It shows that the log file has been appended 2 times after the first use which was on 6/8/2018 15:36:49.382. The timestamps for appends are also given.
 
 [![image.png](https://s22.postimg.cc/jz4xwrba9/image.png)](https://postimg.cc/image/77qrq91i5/)
+
+## Short Keys
+Here is the list of short keys.
+
+[![image.png](https://s22.postimg.cc/7e4gt2v4x/image.png)](https://postimg.cc/image/fjmir8jdp/)
+
