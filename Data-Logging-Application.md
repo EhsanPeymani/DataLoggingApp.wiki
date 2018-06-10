@@ -132,3 +132,5 @@ Here is the list of short keys.
 
 [![image.png](https://s22.postimg.cc/7e4gt2v4x/image.png)](https://postimg.cc/image/fjmir8jdp/)
 
+## Data Viewer
+See [this Wiki page](https://github.com/EhsanPeymani/DataLoggingApp/wiki/Data-Viewer).
