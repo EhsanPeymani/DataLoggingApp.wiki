@@ -15,3 +15,10 @@ The database template can be found from the Data Logging app either using the me
 
 ## Building Database using Wizard
 You can build the database using the wizard. This is especially a good approach if you want to create a new library whose variables are bound to other deployed libraries. 
+
+You have a chance to rename variables. 
+
+## Managing Shared Variable Engine
+You can use this app to deploy libraries, remove or initialize processes. 
+
+[![P15.png](https://s22.postimg.cc/3qoarenpd/P15.png)](https://postimg.cc/image/hx41mmykd/)
