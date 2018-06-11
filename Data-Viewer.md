@@ -12,4 +12,4 @@ It opens the following window.
 ## Online Viewer Mode
 
 
-[![animation1.gif](https://s22.postimg.cc/6nt8rj675/animation1.gif)](https://postimg.cc/image/yb5y5mrdp/)
+[![Everything Is AWESOME](https://s22.postimg.cc/pzf91hslt/P14.png)](https://youtu.be/MlrJzvpPIpI)
