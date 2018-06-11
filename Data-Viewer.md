@@ -14,7 +14,7 @@ This mode will allow you to have a look at the logged data on the TDMS file, and
 
 You can set the window size that you would like to have a look. You can also move the window backward and forward. See the below YouTube video for a demo.
 
-[![Data Viewer-Navigator](https://s22.postimg.cc/6f9wpojhd/P15.png)](https://youtu.be/iwMCOoYkkU0)
+[![Data Viewer-Navigator](https://s22.postimg.cc/uj0oe7mld/P15.png)](https://youtu.be/iwMCOoYkkU0)
 
 ## Online Viewer Mode
 I was confronted with the cases when I needed to see the signals while I was recording signals. Of course, I have built another generic tool, _I call it plotting tool_, but I thought it could be great if I can see the signals as they are recorded. 
