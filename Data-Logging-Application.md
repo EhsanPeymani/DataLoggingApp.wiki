@@ -25,7 +25,7 @@ Here is a picture of the user interface.
 ## System Requirements
 * Windows 7 or higher
 * Minimum 2GB RAM
-* NI Run-time Engine 2014 (if installer is used it will be installed automatically)
+* NI Run-time Engine 2014
 
 ## Supported Data Types
 The data logging applications supports 36 data types including scalars, 1-dimensional, and 2-dimensional arrays. You can find supported data types for data logging in Table 1 in the user guide.
