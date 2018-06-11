@@ -1,4 +1,4 @@
-You would rather run the data viewer from the data logging application since both functionality will work fine. If you run it as a stand-alone application, only the navigator mode would work.
+You would rather run the data viewer from the data logging application since the two functionalities that it owns will work fine. If you run it as a stand-alone application, only the navigator mode would work.
 
 **Disclaimer**: This part of the code is neither finished nor optimized. There might be bugs in the code. I am aware that some part of the functionality requires the user follow a certain order of commands. 
 
